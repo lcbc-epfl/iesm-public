@@ -1,8 +1,8 @@
 ---
 title: Exercise Session 8
-subtitle: IESM Fall 2025-2026
-date: December 1, 2025
-author: "Salomé,  Qihao, Evan, Thibault, Amina" 
+subtitle: IESM Fall 2026-2027
+date: November 30, 2026
+author: "Thibault, Amina, Alice, Evan" 
 output: beamer_presentation
 ---
 
@@ -12,7 +12,7 @@ Course Reminders:
 
 * Exercise 8 interview will be next week (Dec 8) and exercise 9 will not have interviews and will have due date estimatedly around **31. January**
 * We only keep the best 8 grades out of the 9 reports : )
-* Feel free to contact us via email or forum for questions about Ex8 and Ex9 !
+* Feel free to contact us via email or Moodle for questions about Ex8 and Ex9 !
 
 
 # Exercise 8 Finding transition states
