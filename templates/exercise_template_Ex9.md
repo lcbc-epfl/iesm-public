@@ -98,15 +98,15 @@ Take a screenshot of the graph of the potential energy profile you
 In maximum 3 sentences: Why is the barrier for the epoxide formation so low? Will this be
     the overall barrier for the reaction as depicted in the previous section?
 
-
+**Bonus (maximum 3 sentences):** What happen to the energy profile if we are calculating the free energy instead of the potential energy.
 ```
 
 
 Your answer here
 
-```{admonition} Exercise  9
+```{admonition} Exercise  10
 :class: exercise
-How do the C-Cl and the two relevant C-O bond lengths change during
+Maximum 5 sentences: How do the C-Cl and the two relevant C-O bond lengths change during
     the trajectory? Does the C-C bond in the ring contract as the
     epoxide is formed? Show a graph depicting the evolution of these
     parameters as the reaction progresses. 
@@ -117,9 +117,10 @@ Your answer here
 
 ```{admonition} Exercise 11
 :class: exercise
-What is happening to the methyl group as the reaction proceeds? Find
-    a suitable parameter (angle, dihedral) to describe and characterise
-    possible changes you observe, change the code below. Explain in your report what atoms you considered and take and include the evolutions of the chosen parameters during the IRC procedure. 
+Maximum 5 sentences: What is happening to the methyl group as the reaction proceeds? In the code below,
+    find a suitable parameter (angle, dihedral) to describe and characterise
+    possible changes you observe. Explain in your report what atoms you considered and include a screenshot
+    of the evolutions of the chosen parameters during the IRC procedure. 
 ```
 
 
