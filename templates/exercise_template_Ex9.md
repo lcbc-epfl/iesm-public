@@ -52,7 +52,7 @@ Take a screenshot of the optimised transition state structure. How did the struc
 
 Your answer here
 
-```{admonition} Exercise 4
+```{admonition} Exercise 5
 :class: exercise
 Report the value of the negative frequency that you obtain.  What motion is this mode related to?
 What motions are associated with low and high vibrational frequencies? Choose two positive vibrational modes and desribe their particular associated motion.
@@ -61,7 +61,7 @@ What motions are associated with low and high vibrational frequencies? Choose tw
 
 Your answer here
 
-```{admonition} Exercise 5
+```{admonition} Exercise 6
 :class: exercise
 Is the transition state you predicted an early or a late transition state? What about the guess?
 ```
@@ -69,7 +69,7 @@ Is the transition state you predicted an early or a late transition state? What 
 
 Your answer here
 
-```{admonition} Exercise 6
+```{admonition} Exercise 7
 :class: exercise
 Having found a transition state, how would you now obtain the barrier height for your reaction? Are there ways of verifying whether you have found a meaningful
     transition state? **Bonus:** How would you define 'meaningful' in
