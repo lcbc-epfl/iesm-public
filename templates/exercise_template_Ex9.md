@@ -32,7 +32,7 @@ Your answer here
 ```{admonition} Exercise 2
 :class: exercise 
 Draw a possible transition state structure and identify the
-chirality centre. (Not needed but if you want, maximum 3 sentences of explanation).
+chiral centre. (Not needed but if you want, maximum 3 sentences of explanation).
 ```
 
 Your answer here
