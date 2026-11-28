@@ -55,8 +55,8 @@ Your answer here
 ```{admonition} Exercise 5
 :class: exercise
 In maximum 5 sentences: Report the value of the negative frequency that you obtained and which motion it relates to.
-What motions are in general associated with low and high vibrational frequencies? Give an example for each low and 
- high vibrational frequency and describe their particular associated motion.
+What motions are in general associated with low and high vibrational frequencies? From your calculation identify an example of 
+a low and an example of a high vibrational frequency and describe their particular associated motion.
 ```
 
 
