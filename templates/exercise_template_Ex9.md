@@ -83,7 +83,7 @@ Your answer here
 
 ```{admonition} Exercise 8
 :class: exercise
-Is the stereochemistry at the carbon at which the reaction takes
+In one sentence, is the stereochemistry at the carbon at which the reaction takes
     place retained?
 ```
 
@@ -94,8 +94,11 @@ Your answer here
 :class: exercise
 Take a screenshot of the graph of the potential energy profile you
     recorded. 
-Why is the barrier for the epoxide formation so low? Will this be
+ 
+In maximum 3 sentences: Why is the barrier for the epoxide formation so low? Will this be
     the overall barrier for the reaction as depicted in the previous section?
+
+
 ```
 
 
