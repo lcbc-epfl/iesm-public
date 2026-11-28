@@ -88,7 +88,7 @@ Is the stereochemistry at the carbon at which the reaction takes
 
 Your answer here
 
-```{admonition} Exercise 7
+```{admonition} Exercise 9
 :class: exercise
 Take a screenshot of the graph of the potential energy profile you
     recorded. 
@@ -110,7 +110,7 @@ How do the C-Cl and the two relevant C-O bond lengths change during
 
 Your answer here
 
-```{admonition} Exercise 10
+```{admonition} Exercise 11
 :class: exercise
 What is happening to the methyl group as the reaction proceeds? Find
     a suitable parameter (angle, dihedral) to describe and characterise
