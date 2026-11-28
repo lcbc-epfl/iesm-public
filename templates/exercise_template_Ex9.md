@@ -46,7 +46,7 @@ Your answer here
 
 ```{admonition} Exercise 4
 :class: exercise
-Take a screenshot of the optimised transition state structure. How did the structure change with respect to the constrained-optimised guess?
+Take a screenshot of the optimised transition state structure. Explain in maximum 2 sentences how the structure changed.
 ```
 
 
@@ -54,8 +54,9 @@ Your answer here
 
 ```{admonition} Exercise 5
 :class: exercise
-Report the value of the negative frequency that you obtain.  What motion is this mode related to?
-What motions are associated with low and high vibrational frequencies? Choose two positive vibrational modes and desribe their particular associated motion.
+In maximum 5 sentences: Report the value of the negative frequency that you obtain and which motion it relates to.
+What motions are in general associated with low and high vibrational frequencies? Give an example for each low and 
+ high vibrational frequency and desribe their particular associated motion.
 ```
 
 
@@ -63,7 +64,7 @@ Your answer here
 
 ```{admonition} Exercise 6
 :class: exercise
-Is the transition state you predicted an early or a late transition state? What about the guess?
+Maximum 2 sentences: Is the transition state you predicted an early or a late transition state? What about the guess?
 ```
 
 
@@ -71,9 +72,10 @@ Your answer here
 
 ```{admonition} Exercise 7
 :class: exercise
-Having found a transition state, how would you now obtain the barrier height for your reaction? Are there ways of verifying whether you have found a meaningful
-    transition state? **Bonus:** How would you define 'meaningful' in
-    this context?
+In maximum 4 sentences: Having found a transition state, how would you now obtain the barrier height for your reaction?
+    Are there ways of verifying whether you have found a meaningful transition state? 
+
+**Bonus (maximum 2 sentences):** How would you define 'meaningful' in this context?
 ```
 
 
