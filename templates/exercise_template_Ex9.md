@@ -98,7 +98,7 @@ Take a screenshot of the graph of the potential energy profile you
 In maximum 3 sentences: Why is the barrier for the epoxide formation so low? Will this be
     the overall barrier for the reaction as depicted in the previous section?
 
-**Bonus (maximum 3 sentences):** What happen to the energy profile if we are calculating the free energy instead of the potential energy.
+**Bonus (maximum 3 sentences):** What happens to the energy profile if we are calculating the free energy instead of the potential energy.
 ```
 
 
