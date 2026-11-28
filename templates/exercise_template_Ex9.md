@@ -22,10 +22,8 @@ Note, that references to other parts of the documents aren't resolved in this te
 
 ```{admonition} Exercise 1
 :class: exercise 
-What kind of reaction mechanism would you expect? Would you expect
-    the stereochemistry at the chiral carbon to be preserved? Identify
-    the chirality centre in the chloropropanolate and the product
-    epoxide.
+In maximum 5 sentences: What kind of reaction mechanism would you expect?
+    Would you expect the stereochemistry at the chiral carbon to be preserved?
 ```
 
 
@@ -33,7 +31,8 @@ Your answer here
 
 ```{admonition} Exercise 2
 :class: exercise 
-Suggest possible transition state structures.
+Draw a possible transition state structure and identify the
+chirality centre. (Not needed but if you want, maximum 3 sentences of explanation).
 ```
 
 Your answer here
