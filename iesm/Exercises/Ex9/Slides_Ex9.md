@@ -38,7 +38,7 @@ In this set of exercises, we will learn how to traverse the potential energy lan
 ![](/data/iesm/images/miniumenergypath.png){width=75%}
 
 # Tips
-* **Recent changes have been made to this exercise, please press on the "rocket" button before starting the exercise and make sure you have 11 well-ordered questions"
+* **Recent changes have been made to this exercise, please press on the "rocket" button before starting the exercise and make sure you have 11 well-ordered questions.**
 * You do not need to run all notebooks! We provide some data to you while writing out the code if you're interested.
 * Read instructions carefully on how to generate a "guess" transition state
 * Calculations may take time, please don't be alarmed!
