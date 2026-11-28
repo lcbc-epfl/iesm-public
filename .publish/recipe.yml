@@ -22,6 +22,5 @@ target:
     - "iesm"
     - ".publish"
   remove_after_copy:
-    - "iesm/Exercises/Ex*/*_instructor*"
     - "iesm/Exercises/*_instructor*"
     - "iesm/images/solution*"
