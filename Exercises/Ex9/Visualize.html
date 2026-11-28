@@ -462,10 +462,9 @@ document.write(`
             </div>
             <nav aria-label="Page">
                 <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#download-the-other-part-of-the-trajectory-from-your-colleague">8.5.1. Download the other part of the trajectory from your colleague</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-trajectory">8.5.2. Visualize the trajectory</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-the-minium-energy-path">8.5.3. Plot the minium energy path</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-bonds">8.5.4. Analyse Bonds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-trajectory">8.5.1. Visualize the trajectory</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-the-minium-energy-path">8.5.2. Plot the minium energy path</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-bonds">8.5.3. Analyse Bonds</a></li>
 </ul>
             </nav>
         </div>
@@ -494,9 +493,7 @@ document.write(`
 </div>
 </div>
 </div>
-<section id="download-the-other-part-of-the-trajectory-from-your-colleague">
-<h2><span class="section-number">8.5.1. </span>Download the other part of the trajectory from your colleague<a class="headerlink" href="#download-the-other-part-of-the-trajectory-from-your-colleague" title="Link to this heading">#</a></h2>
-<p>This load the pickled objects from disk</p>
+<p>You can load the energy and trajectory files from the provided “backward.p” and “forward.p” with:</p>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">backward_e</span><span class="p">,</span> <span class="n">traj_backward</span><span class="p">,</span> <span class="n">traj_backward_np</span> <span class="o">=</span> <span class="n">pickle</span><span class="o">.</span><span class="n">load</span><span class="p">(</span> <span class="nb">open</span><span class="p">(</span> <span class="s2">"backward.p"</span><span class="p">,</span> <span class="s2">"rb"</span> <span class="p">)</span> <span class="p">)</span>
@@ -527,17 +524,14 @@ document.write(`
 </div>
 </div>
 </div>
-</section>
 <section id="visualize-the-trajectory">
-<h2><span class="section-number">8.5.2. </span>Visualize the trajectory<a class="headerlink" href="#visualize-the-trajectory" title="Link to this heading">#</a></h2>
+<h2><span class="section-number">8.5.1. </span>Visualize the trajectory<a class="headerlink" href="#visualize-the-trajectory" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">drawXYZGeomSlider</span><span class="p">(</span><span class="n">traj</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
-<div class="cell_output docutils container">
-<script type="application/vnd.jupyter.widget-view+json">{"model_id": "ed6f4bfd18ca48298cc52ee5d3f324a0", "version_major": 2, "version_minor": 0}</script></div>
 </div>
 <div class="exercise admonition">
 <p class="admonition-title">Exercise 8</p>
@@ -546,7 +540,7 @@ place retained?</p>
 </div>
 </section>
 <section id="plot-the-minium-energy-path">
-<h2><span class="section-number">8.5.3. </span>Plot the minium energy path<a class="headerlink" href="#plot-the-minium-energy-path" title="Link to this heading">#</a></h2>
+<h2><span class="section-number">8.5.2. </span>Plot the minium energy path<a class="headerlink" href="#plot-the-minium-energy-path" title="Link to this heading">#</a></h2>
 <div class="cell docutils container">
 <div class="cell_input docutils container">
 <div class="highlight-ipython3 notranslate"><div class="highlight"><pre><span></span><span class="n">fig</span><span class="p">,</span> <span class="n">ax</span> <span class="o">=</span>  <span class="n">plt</span><span class="o">.</span><span class="n">subplots</span><span class="p">(</span><span class="mi">1</span><span class="p">)</span>
@@ -570,7 +564,7 @@ the overall barrier for the reaction as depicted in the previous section?</p>
 </div>
 </section>
 <section id="analyse-bonds">
-<h2><span class="section-number">8.5.4. </span>Analyse Bonds<a class="headerlink" href="#analyse-bonds" title="Link to this heading">#</a></h2>
+<h2><span class="section-number">8.5.3. </span>Analyse Bonds<a class="headerlink" href="#analyse-bonds" title="Link to this heading">#</a></h2>
 <p>For the visualization we used a list of xyz file formated strings.
 For the analysis it is more convenient to work with a list of numpy arrays.</p>
 <p>Let’s have a look at different bond distances involving different atoms in the molecule.</p>
@@ -667,16 +661,16 @@ of the evolutions of the chosen parameters during the IRC procedure.</p>
         },
         codeMirrorConfig: {
             theme: "abcdef",
-            mode: "psi4"
+            mode: "compchem"
         },
         kernelOptions: {
-            name: "psi4",
+            name: "compchem",
             path: "./Exercises/Ex9"
         },
         predefinedOutput: true
     }
     </script>
-    <script>kernelName = 'psi4'</script>
+    <script>kernelName = 'compchem'</script>
 
                 </article>
               
@@ -722,10 +716,9 @@ of the evolutions of the chosen parameters during the IRC procedure.</p>
   </div>
   <nav class="bd-toc-nav page-toc">
     <ul class="visible nav section-nav flex-column">
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#download-the-other-part-of-the-trajectory-from-your-colleague">8.5.1. Download the other part of the trajectory from your colleague</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-trajectory">8.5.2. Visualize the trajectory</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-the-minium-energy-path">8.5.3. Plot the minium energy path</a></li>
-<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-bonds">8.5.4. Analyse Bonds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#visualize-the-trajectory">8.5.1. Visualize the trajectory</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#plot-the-minium-energy-path">8.5.2. Plot the minium energy path</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyse-bonds">8.5.3. Analyse Bonds</a></li>
 </ul>
   </nav></div>
 
