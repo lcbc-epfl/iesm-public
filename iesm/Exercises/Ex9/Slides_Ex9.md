@@ -10,7 +10,7 @@ output: beamer_presentation
 
 Course Reminders:
 
-* Exercise 8 interview will be next week (Dec 8) and exercise 9 will not have interviews and will have due date estimatedly around **31. January**
+* Exercise 8 interview will be next week (Dec 7) and exercise 9 will not have interviews and will have due date in **January**
 * We only keep the best 8 grades out of the 9 reports : )
 * Feel free to contact us via email or Moodle for questions about Ex8 and Ex9 !
 
@@ -38,7 +38,8 @@ In this set of exercises, we will learn how to traverse the potential energy lan
 ![](/data/iesm/images/miniumenergypath.png){width=75%}
 
 # Tips
-* You do not need to run all notebooks! We provide some data to you (we are the "colleague" in this case) while writing out the code if you're interested.
+* **Recent changes have been made to this exercise, please press on the "rocket" button before starting the exercise and make sure you have 11 well-ordered questions"
+* You do not need to run all notebooks! We provide some data to you while writing out the code if you're interested.
 * Read instructions carefully on how to generate a "guess" transition state
 * Calculations may take time, please don't be alarmed!
 * Notebooks are named Ex 9 based on past ordering, but this is Ex 8
