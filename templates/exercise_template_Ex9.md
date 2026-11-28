@@ -39,7 +39,7 @@ Your answer here
 
 ```{admonition} Exercise 3
 :class: exercise 
-Include a screenshot of the transition state in your report that you obtained and the corresponding Z-matrix for the transition state guess
+In your report, include a screenshot of the guess transition state and the corresponding Z-matrix.
 ```
 
 Your answer here
